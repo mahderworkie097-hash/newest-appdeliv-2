@@ -1,0 +1,8 @@
+{
+  "dart.analysisExcludedFolders": [
+    "flutter_app"
+  ],
+  "dart.showTodos": false,
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "editor.formatOnSave": true
+}

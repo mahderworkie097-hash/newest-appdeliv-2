@@ -1,0 +1,15 @@
+# Analysis options to prevent VS Code Dart analyzer errors when Flutter SDK is not locally linked
+analyzer:
+  exclude:
+    - "**"
+  errors:
+    uri_does_not_exist: ignore
+    undefined_class: ignore
+    undefined_identifier: ignore
+    undefined_method: ignore
+    undefined_getter: ignore
+    undefined_setter: ignore
+    undefined_function: ignore
+    missing_required_param: ignore
+    missing_return: ignore
+    invalid_annotation_target: ignore

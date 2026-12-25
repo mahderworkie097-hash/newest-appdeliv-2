@@ -1,0 +1,1259 @@
+{
+  "users": {
+    "seblemamush93@gmail.com": {
+      "name": "Seble Mamush",
+      "pass": "111111",
+      "role": "customer",
+      "address": "Bole Road, Near Edna Mall, Addis Ababa",
+      "phone": "+251 911 234 567",
+      "balance": 120,
+      "photoUrl": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=150&q=80",
+      "cart": []
+    },
+    "abebe.bikila@gmail.com": {
+      "name": "Abebe Bikila",
+      "pass": "123456",
+      "role": "customer",
+      "address": "Meskel Square, Addis Ababa",
+      "phone": "+251 911 987 654",
+      "balance": 14.25,
+      "photoUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80"
+    },
+    "kitchen@kingmass.et": {
+      "name": "King Mass Kitchen & Dispatch",
+      "pass": "123456",
+      "role": "kitchen",
+      "address": "Main Kitchen, Bole Road, Addis Ababa",
+      "phone": "+251 911 000 999",
+      "balance": 0,
+      "photoUrl": ""
+    },
+    "mamushseble5@gmail.com": {
+      "email": "mamushseble5@gmail.com",
+      "name": "seble",
+      "pass": "b33f3a9699ef81db77d2899c5aeabc2bd05c8034814f23f1f5506533aac2d6bb",
+      "role": "customer",
+      "address": "adis abeba",
+      "phone": "0963488480",
+      "balance": 120,
+      "photoUrl": "",
+      "cart": [],
+      "createdAt": "2026-12-07T16:05:39.286Z",
+      "updatedAt": "2026-12-07T18:36:36.542Z"
+    },
+    "mamushseble@gmail.com": {
+      "email": "mamushseble@gmail.com",
+      "name": "sara sami",
+      "pass": "678f1273ec71a2cd538c95641bf0b43480d7b1a497690897423587ef48dbff70",
+      "role": "kitchen",
+      "address": "Bole Main Kitchen — Kitchen & Dispatch Manager",
+      "phone": "",
+      "balance": 0,
+      "photoUrl": "",
+      "cart": [],
+      "createdAt": "2026-12-07T16:08:32.162Z",
+      "updatedAt": "2026-12-07T16:08:32.163Z"
+    }
+  },
+  "orders": [
+    {
+      "id": "HE-792922",
+      "email": "mamushseble5@gmail.com",
+      "customerName": "seble",
+      "phone": "0963488480",
+      "date": "Dec 7, 2026",
+      "time": "09:36 PM",
+      "items": [
+        {
+          "name": "Tibs (Lamb/የበግ)",
+          "quantity": 1,
+          "price": 16.5,
+          "image": "/src/assets/images/tibs_dish_1792433446429.jpg"
+        }
+      ],
+      "totalUSD": 16.5,
+      "totalBirr": 990,
+      "paymentMethod": "bank",
+      "methodName": "Bank Transfer (Lion International Bank)",
+      "bankName": "Lion International Bank",
+      "accountNumber": "100035677889",
+      "deliveryMethod": "Motorbike 🛵",
+      "driverName": "Abebe Bekele (አበበ በቀለ - የሞተር አሽከርካሪ 🛵)",
+      "deliveryAddress": "adis abeba",
+      "deliveryTime": "31–39 mins",
+      "status": "Order Received",
+      "createdAt": "2026-12-07T18:36:36.513Z"
+    },
+    {
+      "id": "HE-586818",
+      "email": "mamushseble5@gmail.com",
+      "customerName": "seble",
+      "phone": "0963488480",
+      "date": "Dec 7, 2026",
+      "time": "09:27 PM",
+      "items": [
+        {
+          "name": "Zilzil Tibs (Lamb/የበግ)",
+          "quantity": 1,
+          "price": 16.99,
+          "image": "/src/assets/images/zilziltibs_dish_1792433462903.jpg"
+        }
+      ],
+      "totalUSD": 16.99,
+      "totalBirr": 1019,
+      "paymentMethod": "bank",
+      "methodName": "Bank Transfer (Lion International Bank)",
+      "bankName": "Lion International Bank",
+      "accountNumber": "100035677889",
+      "deliveryMethod": "Motorbike 🛵",
+      "driverName": "Abebe Bekele (አበበ በቀለ - የሞተር አሽከርካሪ 🛵)",
+      "deliveryAddress": "adis abeba",
+      "deliveryTime": "31–39 mins",
+      "status": "Delivered",
+      "createdAt": "2026-12-07T18:27:05.194Z",
+      "handledByEmail": "mamushseble@gmail.com",
+      "handledByName": "sara sami",
+      "acceptedAt": "09:35 PM",
+      "deliveredAt": "09:35 PM"
+    },
+    {
+      "id": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "customerName": "seble",
+      "phone": "0963488480",
+      "date": "Dec 7, 2026",
+      "time": "09:20 PM",
+      "items": [
+        {
+          "name": "Coffee",
+          "quantity": 1,
+          "price": 7.5,
+          "image": "/src/assets/images/ethiopian_coffee_1783450368420.jpg"
+        }
+      ],
+      "totalUSD": 7.5,
+      "totalBirr": 450,
+      "paymentMethod": "bank",
+      "methodName": "Bank Transfer (Lion International Bank)",
+      "bankName": "Lion International Bank",
+      "accountNumber": "100035677889",
+      "deliveryMethod": "Motorbike 🛵",
+      "driverName": "Abebe Bekele (አበበ በቀለ - የሞተር አሽከርካሪ 🛵)",
+      "deliveryAddress": "adis abeba",
+      "deliveryTime": "23–31 mins",
+      "status": "Delivered",
+      "createdAt": "2026-12-07T18:20:59.072Z",
+      "handledByEmail": "mamushseble@gmail.com",
+      "handledByName": "sara sami",
+      "acceptedAt": "09:35 PM",
+      "deliveredAt": "09:35 PM"
+    },
+    {
+      "id": "HE-475562",
+      "email": "mamushseble5@gmail.com",
+      "customerName": "seble",
+      "phone": "0963488480",
+      "date": "Dec 7, 2026",
+      "time": "08:55 PM",
+      "items": [
+        {
+          "name": "Tibs (Lamb/የበግ)",
+          "quantity": 1,
+          "price": 16.5,
+          "image": "/src/assets/images/tibs_dish_1792433446429.jpg"
+        }
+      ],
+      "totalUSD": 16.5,
+      "totalBirr": 990,
+      "paymentMethod": "bank",
+      "methodName": "Bank Transfer (Lion International Bank)",
+      "bankName": "Lion International Bank",
+      "accountNumber": "100035677889",
+      "deliveryMethod": "Motorbike 🛵",
+      "driverName": "Abebe Bekele (አበበ በቀለ - የሞተር አሽከርካሪ 🛵)",
+      "deliveryAddress": "adis abeba",
+      "deliveryTime": "31–39 mins",
+      "status": "Delivered",
+      "createdAt": "2026-12-07T17:55:40.247Z",
+      "handledByEmail": "mamushseble@gmail.com",
+      "handledByName": "sara sami",
+      "acceptedAt": "09:35 PM",
+      "deliveredAt": "09:35 PM"
+    },
+    {
+      "id": "HE-153540",
+      "email": "mamushseble5@gmail.com",
+      "customerName": "seble",
+      "phone": "0963488480",
+      "date": "Dec 7, 2026",
+      "time": "08:33 PM",
+      "items": [
+        {
+          "name": "Kitfo (Beef/የበሬ)",
+          "quantity": 1,
+          "price": 15.99,
+          "image": "/src/assets/images/gurage_kitfo_1783450313089.jpg"
+        }
+      ],
+      "totalUSD": 15.99,
+      "totalBirr": 959,
+      "paymentMethod": "bank",
+      "methodName": "Bank Transfer (Lion International Bank)",
+      "bankName": "Lion International Bank",
+      "accountNumber": "100035677889",
+      "deliveryMethod": "Motorbike 🛵",
+      "driverName": "Abebe Bekele (አበበ በቀለ - የሞተር አሽከርካሪ 🛵)",
+      "deliveryAddress": "adis abeba",
+      "deliveryTime": "31–39 mins",
+      "status": "Delivered",
+      "createdAt": "2026-12-07T17:33:49.408Z",
+      "handledByEmail": "mamushseble@gmail.com",
+      "handledByName": "sara sami",
+      "acceptedAt": "09:35 PM",
+      "deliveredAt": "09:35 PM"
+    },
+    {
+      "id": "HE-231540",
+      "email": "mamushseble5@gmail.com",
+      "customerName": "seble",
+      "phone": "0963488480",
+      "date": "Dec 7, 2026",
+      "time": "07:44 PM",
+      "items": [
+        {
+          "name": "Kitfo (Beef/የበሬ)",
+          "quantity": 1,
+          "price": 15.99,
+          "image": "/src/assets/images/gurage_kitfo_1783450313089.jpg"
+        }
+      ],
+      "totalUSD": 15.99,
+      "totalBirr": 959,
+      "paymentMethod": "bank",
+      "methodName": "Bank Transfer (Lion International Bank)",
+      "bankName": "Lion International Bank",
+      "accountNumber": "100035677889",
+      "deliveryMethod": "Motorbike 🛵",
+      "driverName": "Abebe Bekele (አበበ በቀለ - የሞተር አሽከርካሪ 🛵)",
+      "deliveryAddress": "adis abeba",
+      "deliveryTime": "25-35 mins",
+      "status": "Delivered",
+      "createdAt": "2026-12-07T16:44:38.870Z",
+      "handledByEmail": "mamushseble@gmail.com",
+      "handledByName": "sara sami",
+      "acceptedAt": "08:21 PM",
+      "deliveredAt": "08:21 PM"
+    },
+    {
+      "id": "HE-349858",
+      "email": "mamushseble5@gmail.com",
+      "customerName": "seble",
+      "phone": "0963488480",
+      "date": "Dec 7, 2026",
+      "time": "07:07 PM",
+      "items": [
+        {
+          "name": "Tibs (Lamb/የበግ)",
+          "quantity": 1,
+          "price": 16.5,
+          "image": "/src/assets/images/tibs_dish_1792433446429.jpg"
+        }
+      ],
+      "totalUSD": 16.5,
+      "totalBirr": 990,
+      "paymentMethod": "bank",
+      "methodName": "Bank Transfer (Lion International Bank)",
+      "bankName": "Lion International Bank",
+      "accountNumber": "100035677889",
+      "deliveryMethod": "Bajaj 🛺",
+      "driverName": "Abebe Bekele (አበበ በቀለ - የባጃጅ አሽከርካሪ 🛺)",
+      "deliveryAddress": "adis abeba",
+      "deliveryTime": "25-35 mins",
+      "status": "Delivered",
+      "createdAt": "2026-12-07T16:07:08.924Z",
+      "handledByEmail": "mamushseble@gmail.com",
+      "handledByName": "sara sami",
+      "acceptedAt": "07:13 PM",
+      "deliveredAt": "07:13 PM"
+    },
+    {
+      "id": "HE-490246",
+      "email": "seblemamush93@gmail.com",
+      "customerName": "Seble Mamush",
+      "phone": "+251 911 234 567",
+      "date": "Dec 1, 2026",
+      "time": "06:56 PM",
+      "items": [
+        {
+          "name": "Gacha Tibs (Lamb/የበግ)",
+          "quantity": 1,
+          "price": 17.5,
+          "image": "/src/assets/images/gachatibs_dish_1792433413599.jpg"
+        }
+      ],
+      "totalUSD": 17.5,
+      "totalBirr": 1050,
+      "paymentMethod": "bank",
+      "methodName": "Bank Transfer (Dashen Bank (ዳሸን ባንክ))",
+      "bankName": "Dashen Bank (ዳሸን ባንክ)",
+      "accountNumber": "•••• •••• •••• 6533",
+      "deliveryMethod": "Motorbike 🛵",
+      "driverName": "Abebe Bekele (አበበ በቀለ - የሞተር አሽከርካሪ 🛵)",
+      "deliveryAddress": "Bole Road, Near Edna Mall, Addis Ababa",
+      "deliveryTime": "25-35 mins",
+      "status": "Delivered",
+      "createdAt": "2026-12-01T15:56:12.071Z",
+      "handledByEmail": "mamushseble5@gmail.com",
+      "handledByName": "sara",
+      "acceptedAt": "11:29 AM",
+      "deliveredAt": "11:29 AM"
+    },
+    {
+      "id": "HE-227065",
+      "email": "seblemamush93@gmail.com",
+      "customerName": "Seble Mamush",
+      "phone": "+251 911 234 567",
+      "date": "Dec 1, 2026",
+      "time": "06:55 PM",
+      "items": [
+        {
+          "name": "Beyeaynet",
+          "quantity": 1,
+          "price": 18.99,
+          "image": "/src/assets/images/beyeaynet_dish_1792433381486.jpg"
+        }
+      ],
+      "totalUSD": 18.99,
+      "totalBirr": 1139,
+      "paymentMethod": "bank",
+      "methodName": "Bank Transfer (Dashen Bank (ዳሸን ባንክ))",
+      "bankName": "Dashen Bank (ዳሸን ባንክ)",
+      "accountNumber": "•••• •••• •••• 6533",
+      "deliveryMethod": "Motorbike 🛵",
+      "driverName": "Abebe Bekele (አበበ በቀለ - የሞተር አሽከርካሪ 🛵)",
+      "deliveryAddress": "Bole Road, Near Edna Mall, Addis Ababa",
+      "deliveryTime": "25-35 mins",
+      "status": "Delivered",
+      "createdAt": "2026-12-01T15:55:24.842Z",
+      "handledByEmail": "mamushseble@gmail.com",
+      "handledByName": "sara sami",
+      "acceptedAt": "07:13 PM",
+      "deliveredAt": "07:13 PM"
+    },
+    {
+      "id": "HE-159890",
+      "email": "seblemamush93@gmail.com",
+      "date": "Oct 21, 2026 10:12 AM",
+      "items": [
+        {
+          "name": "Sizzling Shekla Tibs",
+          "price": 16.99,
+          "quantity": 1
+        }
+      ],
+      "totalUSD": 16.99,
+      "totalBirr": 2124,
+      "paymentMethod": "bank",
+      "methodName": null,
+      "accountNumber": null,
+      "driverName": "Tewodros (ቴዎድሮስ - የሞተር አሽከርካሪ)",
+      "deliveryAddress": "Bole Road, Near Edna Mall, Addis Ababa",
+      "deliveryTime": "25-35 mins",
+      "status": "On Its Way",
+      "createdAt": "2026-10-21T10:12:45.828Z"
+    },
+    {
+      "id": "HE-570093",
+      "email": "seblemamush93@gmail.com",
+      "date": "Jun 14, 2026 01:15 PM",
+      "items": [
+        {
+          "name": "Doro Wet",
+          "quantity": 1,
+          "price": 17
+        }
+      ],
+      "totalUSD": 17,
+      "totalBirr": 1020,
+      "paymentMethod": "bank",
+      "methodName": "Commercial Bank of Ethiopia (CBE)",
+      "accountNumber": "•••• •••• •••• 1024",
+      "status": "Delivered",
+      "handledByEmail": "mamushseble5@gmail.com",
+      "handledByName": "sara",
+      "acceptedAt": "11:29 AM",
+      "deliveredAt": "11:29 AM"
+    },
+    {
+      "id": "HE-570094",
+      "email": "seblemamush93@gmail.com",
+      "date": "Jul 14, 2026 02:37 PM",
+      "items": [
+        {
+          "name": "Zilzil Tibs (Lamb/የበግ)",
+          "quantity": 1,
+          "price": 16.99,
+          "image": "/src/assets/images/zilzil_beef_tibs_1783450347381.jpg"
+        }
+      ],
+      "totalUSD": 16.99,
+      "totalBirr": 1019,
+      "paymentMethod": "bank",
+      "methodName": "Dashen Bank (ዳሸን ባንክ)",
+      "accountNumber": "•••• •••• •••• 6533",
+      "status": "On Its Way"
+    }
+  ],
+  "paymentMethods": [
+    {
+      "id": "method-dashen",
+      "email": "seblemamush93@gmail.com",
+      "type": "bank",
+      "bankId": "dashen",
+      "bankName": "Dashen Bank (ዳሸን ባንክ)",
+      "accountNumber": "•••• •••• •••• 6533",
+      "isDefault": true,
+      "balance": 1000
+    },
+    {
+      "id": "method-cbe",
+      "email": "seblemamush93@gmail.com",
+      "type": "bank",
+      "bankId": "cbe",
+      "bankName": "Commercial Bank of Ethiopia (CBE)",
+      "accountNumber": "•••• •••• •••• 1024",
+      "isDefault": false,
+      "balance": 500
+    },
+    {
+      "id": "method-1796659618400-619",
+      "email": "mamushseble5@gmail.com",
+      "type": "bank",
+      "balance": 10,
+      "bankId": "lion",
+      "bankName": "Lion International Bank",
+      "accountNumber": "100035677889",
+      "cardType": null,
+      "cardholderName": null,
+      "cardNumber": null,
+      "isDefault": true,
+      "createdAt": "2026-12-07T16:06:58.400Z"
+    }
+  ],
+  "chatMessages": [
+    {
+      "id": 1,
+      "orderId": "HE-349858",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "where are you",
+      "createdAt": "2026-12-07T16:07:24.427Z"
+    },
+    {
+      "id": 2,
+      "orderId": "HE-349858",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "The chef is finishing plating and packing your meal now—I'll pick it up in a couple of minutes and head to adis abeba!",
+      "createdAt": "2026-12-07T16:07:24.456Z"
+    },
+    {
+      "id": 3,
+      "orderId": "HE-231540",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "is it ready",
+      "createdAt": "2026-12-07T16:44:49.174Z"
+    },
+    {
+      "id": 4,
+      "orderId": "HE-231540",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Got it—I read your message (\"is it ready\"). Your food is still preparing and estimated arrival is ~31 mins (~08:15 PM).",
+      "createdAt": "2026-12-07T16:44:49.208Z"
+    },
+    {
+      "id": 5,
+      "orderId": "HE-231540",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "when you arrive",
+      "createdAt": "2026-12-07T16:45:03.057Z"
+    },
+    {
+      "id": 6,
+      "orderId": "HE-231540",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Your order #HE-231540 is still being prepared at Bole Main Kitchen (not dispatched yet). Kitchen prep needs ~15 mins plus ~16 mins by motorbike to adis abeba (~5.5 km)—estimated arrival in ~31 mins (~08:16 PM).",
+      "createdAt": "2026-12-07T16:45:03.070Z"
+    },
+    {
+      "id": 7,
+      "orderId": "HE-231540",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "ok callme when you come",
+      "createdAt": "2026-12-07T17:08:16.073Z"
+    },
+    {
+      "id": 8,
+      "orderId": "HE-231540",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Your order #HE-231540 is still being prepared at Bole Main Kitchen (not dispatched yet). Kitchen prep needs ~4 mins plus ~16 mins by motorbike to adis abeba (~5.5 km)—estimated arrival in ~20 mins (~08:28 PM). Got it! I will call you as soon as I pull up to adis abeba. My line is +251 911 234 567.",
+      "createdAt": "2026-12-07T17:08:16.157Z"
+    },
+    {
+      "id": 9,
+      "orderId": "HE-153540",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "where you are",
+      "createdAt": "2026-12-07T17:34:41.411Z"
+    },
+    {
+      "id": 10,
+      "orderId": "HE-153540",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Your order #HE-153540 is still being prepared at Bole Main Kitchen (not dispatched yet). Kitchen prep needs ~15 mins plus ~16 mins by motorbike to adis abeba (~5.5 km)—estimated arrival in ~31 mins (~09:05 PM).",
+      "createdAt": "2026-12-07T17:34:41.438Z"
+    },
+    {
+      "id": 11,
+      "orderId": "HE-475562",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "you come",
+      "createdAt": "2026-12-07T17:55:51.945Z"
+    },
+    {
+      "id": 12,
+      "orderId": "HE-475562",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Got your message—both I and our Kitchen & Dispatch team can see it! We'll reply by email if kitchen action is needed, and your order stays on track for ~09:26 PM.",
+      "createdAt": "2026-12-07T17:55:51.976Z"
+    },
+    {
+      "id": 13,
+      "orderId": "HE-475562",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "where are you",
+      "createdAt": "2026-12-07T17:56:11.760Z"
+    },
+    {
+      "id": 14,
+      "orderId": "HE-475562",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "I'm right here at Bole Main Kitchen waiting to pick up your 1x Tibs (Lamb/የበግ)! Once the chefs pack it (~15 mins), I'll head straight to adis abeba (~16 mins ride by motorbike), arriving around 09:27 PM.",
+      "createdAt": "2026-12-07T17:56:11.773Z"
+    },
+    {
+      "id": 15,
+      "orderId": "HE-475562",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "ok good",
+      "createdAt": "2026-12-07T17:56:32.078Z"
+    },
+    {
+      "id": 16,
+      "orderId": "HE-475562",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "You're welcome! Happy to help—I'll update you as soon as I reach adis abeba (around 09:27 PM).",
+      "createdAt": "2026-12-07T17:56:32.090Z"
+    },
+    {
+      "id": 17,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "hey",
+      "createdAt": "2026-12-07T18:21:04.708Z"
+    },
+    {
+      "id": 18,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Hello seble, doing great thanks! I'm Abebe, your rider. Your order is cooking at Bole Main Kitchen (~23 mins to adis abeba). Anything you need me to tell the kitchen?",
+      "createdAt": "2026-12-07T18:21:04.738Z"
+    },
+    {
+      "id": 19,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "when you arrive",
+      "createdAt": "2026-12-07T18:21:20.867Z"
+    },
+    {
+      "id": 20,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "No, it hasn't arrived yet! I'm still waiting at Bole Main Kitchen while your order #HE-669136 finishes cooking (~7 mins prep + ~16 mins ride to adis abeba, arriving ~09:44 PM).",
+      "createdAt": "2026-12-07T18:21:20.889Z"
+    },
+    {
+      "id": 21,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "ok call me you come",
+      "createdAt": "2026-12-07T18:21:42.432Z"
+    },
+    {
+      "id": 22,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Got it! I'll call you as soon as I arrive at adis abeba. My direct line is +251 911 234 567.",
+      "createdAt": "2026-12-07T18:21:42.445Z"
+    },
+    {
+      "id": 23,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "ok by",
+      "createdAt": "2026-12-07T18:21:52.499Z"
+    },
+    {
+      "id": 24,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "You're welcome! Happy to help—I'll update you as soon as I reach adis abeba (around 09:44 PM).",
+      "createdAt": "2026-12-07T18:21:52.513Z"
+    },
+    {
+      "id": 25,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "you came",
+      "createdAt": "2026-12-07T18:26:14.967Z"
+    },
+    {
+      "id": 26,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Got your message—both I and our Kitchen & Dispatch team can see it! We'll reply by email if kitchen action is needed, and your order stays on track for ~09:46 PM.",
+      "createdAt": "2026-12-07T18:26:15.007Z"
+    },
+    {
+      "id": 27,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "on track",
+      "createdAt": "2026-12-07T18:26:30.666Z"
+    },
+    {
+      "id": 28,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Got your message—both I and our Kitchen & Dispatch team can see it! We'll reply by email if kitchen action is needed, and your order stays on track for ~09:46 PM.",
+      "createdAt": "2026-12-07T18:26:30.674Z"
+    },
+    {
+      "id": 29,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "who come",
+      "createdAt": "2026-12-07T18:26:39.171Z"
+    },
+    {
+      "id": 30,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Got your message—both I and our Kitchen & Dispatch team can see it! We'll reply by email if kitchen action is needed, and your order stays on track for ~09:46 PM.",
+      "createdAt": "2026-12-07T18:26:39.194Z"
+    },
+    {
+      "id": 31,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "you gat my home",
+      "createdAt": "2026-12-07T18:26:51.055Z"
+    },
+    {
+      "id": 32,
+      "orderId": "HE-669136",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Got your message—both I and our Kitchen & Dispatch team can see it! We'll reply by email if kitchen action is needed, and your order stays on track for ~09:46 PM.",
+      "createdAt": "2026-12-07T18:26:51.086Z"
+    },
+    {
+      "id": 33,
+      "orderId": "HE-586818",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "where it arrive",
+      "createdAt": "2026-12-07T18:27:17.818Z"
+    },
+    {
+      "id": 34,
+      "orderId": "HE-586818",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "No, it hasn't arrived yet! I'm still waiting at Bole Main Kitchen while your order #HE-586818 finishes cooking (~15 mins prep + ~16 mins ride to adis abeba, arriving ~09:58 PM).",
+      "createdAt": "2026-12-07T18:27:17.845Z"
+    },
+    {
+      "id": 35,
+      "orderId": "HE-586818",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "ok i will wait it",
+      "createdAt": "2026-12-07T18:27:31.211Z"
+    },
+    {
+      "id": 36,
+      "orderId": "HE-586818",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Got it! Once I reach adis abeba in ~31 mins, I'll follow your gate instructions and wait for you.",
+      "createdAt": "2026-12-07T18:27:31.216Z"
+    },
+    {
+      "id": 37,
+      "orderId": "HE-586818",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "ok",
+      "createdAt": "2026-12-07T18:27:40.479Z"
+    },
+    {
+      "id": 38,
+      "orderId": "HE-586818",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "You're welcome! Happy to help—I'll update you as soon as I reach adis abeba (around 09:58 PM).",
+      "createdAt": "2026-12-07T18:27:40.495Z"
+    },
+    {
+      "id": 39,
+      "orderId": "HE-792922",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "hey",
+      "createdAt": "2026-12-07T18:36:42.939Z"
+    },
+    {
+      "id": 40,
+      "orderId": "HE-792922",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Hello seble, doing great thanks! I'm Abebe, your rider. Your order is cooking at Bole Main Kitchen (~31 mins to adis abeba). Anything you need me to tell the kitchen?",
+      "createdAt": "2026-12-07T18:36:42.962Z"
+    },
+    {
+      "id": 41,
+      "orderId": "HE-792922",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "ok i wii call you after 30 min",
+      "createdAt": "2026-12-07T18:37:06.004Z"
+    },
+    {
+      "id": 42,
+      "orderId": "HE-792922",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Got it! I'll call you as soon as I arrive at adis abeba. My direct line is +251 911 234 567.",
+      "createdAt": "2026-12-07T18:37:06.018Z"
+    },
+    {
+      "id": 43,
+      "orderId": "HE-792922",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "by",
+      "createdAt": "2026-12-07T18:37:14.237Z"
+    },
+    {
+      "id": 44,
+      "orderId": "HE-792922",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "Got your message—both I and our Kitchen & Dispatch team can see it! We'll reply by email if kitchen action is needed, and your order stays on track for ~10:08 PM.",
+      "createdAt": "2026-12-07T18:37:14.303Z"
+    },
+    {
+      "id": 45,
+      "orderId": "HE-792922",
+      "email": "mamushseble5@gmail.com",
+      "sender": "user",
+      "text": "ok",
+      "createdAt": "2026-12-07T18:37:23.771Z"
+    },
+    {
+      "id": 46,
+      "orderId": "HE-792922",
+      "email": "mamushseble5@gmail.com",
+      "sender": "driver",
+      "text": "You're welcome! Happy to help—I'll update you as soon as I reach adis abeba (around 10:08 PM).",
+      "createdAt": "2026-12-07T18:37:23.799Z"
+    }
+  ],
+  "kitchenDispatch": [
+    {
+      "managerEmail": "mamushseble@gmail.com",
+      "managerName": "sara sami",
+      "branch": "Bole Main Kitchen",
+      "responsibility": "Kitchen & Dispatch Manager (Prepare & Handover)",
+      "phone": "+251 911 234 567",
+      "status": "Active",
+      "lastLoginAt": "2026-12-07 09:35:03 PM",
+      "lastActiveAt": "2026-12-07 09:35:47 PM",
+      "totalAcceptedOrders": 7,
+      "totalDeliveredOrders": 7,
+      "totalBirrEarned": 6506,
+      "handledOrders": [
+        {
+          "orderId": "HE-586818",
+          "customerName": "seble",
+          "customerEmail": "mamushseble5@gmail.com",
+          "customerPhone": "0963488480",
+          "totalBirr": 1019,
+          "bankName": "Lion International Bank",
+          "status": "Delivered",
+          "acceptedAt": "09:35:47 PM",
+          "deliveredAt": "09:35:47 PM",
+          "updatedAt": "09:35:47 PM"
+        },
+        {
+          "orderId": "HE-153540",
+          "customerName": "seble",
+          "customerEmail": "mamushseble5@gmail.com",
+          "customerPhone": "0963488480",
+          "totalBirr": 959,
+          "bankName": "Lion International Bank",
+          "status": "Delivered",
+          "acceptedAt": "09:35:40 PM",
+          "deliveredAt": "09:35:41 PM",
+          "updatedAt": "09:35:41 PM"
+        },
+        {
+          "orderId": "HE-475562",
+          "customerName": "seble",
+          "customerEmail": "mamushseble5@gmail.com",
+          "customerPhone": "0963488480",
+          "totalBirr": 990,
+          "bankName": "Lion International Bank",
+          "status": "Delivered",
+          "acceptedAt": "09:35:29 PM",
+          "deliveredAt": "09:35:30 PM",
+          "updatedAt": "09:35:30 PM"
+        },
+        {
+          "orderId": "HE-669136",
+          "customerName": "seble",
+          "customerEmail": "mamushseble5@gmail.com",
+          "customerPhone": "0963488480",
+          "totalBirr": 450,
+          "bankName": "Lion International Bank",
+          "status": "Delivered",
+          "acceptedAt": "09:35:24 PM",
+          "deliveredAt": "09:35:25 PM",
+          "updatedAt": "09:35:25 PM"
+        },
+        {
+          "orderId": "HE-231540",
+          "customerName": "seble",
+          "customerEmail": "mamushseble5@gmail.com",
+          "customerPhone": "0963488480",
+          "totalBirr": 959,
+          "bankName": "Lion International Bank",
+          "status": "Delivered",
+          "acceptedAt": "08:21:29 PM",
+          "deliveredAt": "08:21:31 PM",
+          "updatedAt": "08:21:31 PM"
+        },
+        {
+          "orderId": "HE-227065",
+          "customerName": "Seble Mamush",
+          "customerEmail": "seblemamush93@gmail.com",
+          "customerPhone": "+251 911 234 567",
+          "totalBirr": 1139,
+          "bankName": "Dashen Bank (ዳሸን ባንክ)",
+          "status": "Delivered",
+          "acceptedAt": "07:13:47 PM",
+          "deliveredAt": "07:13:48 PM",
+          "updatedAt": "07:13:48 PM"
+        },
+        {
+          "orderId": "HE-349858",
+          "customerName": "seble",
+          "customerEmail": "mamushseble5@gmail.com",
+          "customerPhone": "0963488480",
+          "totalBirr": 990,
+          "bankName": "Lion International Bank",
+          "status": "Delivered",
+          "acceptedAt": "07:13:44 PM",
+          "deliveredAt": "07:13:45 PM",
+          "updatedAt": "07:13:45 PM"
+        }
+      ]
+    },
+    {
+      "managerEmail": "mamushseble5@gmail.com",
+      "managerName": "sara",
+      "branch": "Bole Main Kitchen",
+      "responsibility": "Kitchen & Dispatch Manager (Prepare & Handover)",
+      "phone": "",
+      "status": "Active",
+      "lastLoginAt": "2026-12-06 11:42:50 AM",
+      "lastActiveAt": "2026-12-06 11:42:50 AM",
+      "totalAcceptedOrders": 2,
+      "totalDeliveredOrders": 2,
+      "totalBirrEarned": 2070,
+      "handledOrders": [
+        {
+          "orderId": "HE-570093",
+          "customerName": "seblemamush93",
+          "customerEmail": "seblemamush93@gmail.com",
+          "customerPhone": "",
+          "totalBirr": 1020,
+          "bankName": "Commercial Bank of Ethiopia (CBE)",
+          "status": "Delivered",
+          "acceptedAt": "11:29:44 AM",
+          "deliveredAt": "11:29:45 AM",
+          "updatedAt": "11:29:45 AM"
+        },
+        {
+          "orderId": "HE-490246",
+          "customerName": "Seble Mamush",
+          "customerEmail": "seblemamush93@gmail.com",
+          "customerPhone": "+251 911 234 567",
+          "totalBirr": 1050,
+          "bankName": "Dashen Bank (ዳሸን ባንክ)",
+          "status": "Delivered",
+          "acceptedAt": "11:29:42 AM",
+          "deliveredAt": "11:29:42 AM",
+          "updatedAt": "11:29:42 AM"
+        }
+      ]
+    },
+    {
+      "managerEmail": "kitchen@kingmass.et",
+      "managerName": "King Mass Kitchen & Dispatch",
+      "branch": "Bole Main Kitchen",
+      "responsibility": "Kitchen & Dispatch Manager (Prepare & Handover)",
+      "phone": "",
+      "status": "active",
+      "totalAcceptedOrders": 0,
+      "totalDeliveredOrders": 0,
+      "totalBirrEarned": 0,
+      "handledOrders": []
+    }
+  ],
+  "kitchenLogs": [
+    {
+      "managerEmail": "mamushseble@gmail.com",
+      "managerName": "sara sami",
+      "branch": "Bole Main Kitchen",
+      "workDate": "2026-12-07",
+      "loginTime": "07:13:33 PM",
+      "lastActiveAt": "09:35:47 PM",
+      "acceptedOrdersCount": 7,
+      "deliveredOrdersCount": 7,
+      "totalBirrEarned": 6506,
+      "handledOrders": [
+        {
+          "orderId": "HE-586818",
+          "customerName": "seble",
+          "customerEmail": "mamushseble5@gmail.com",
+          "customerPhone": "0963488480",
+          "totalBirr": 1019,
+          "bankName": "Lion International Bank",
+          "status": "Delivered",
+          "acceptedAt": "09:35:47 PM",
+          "deliveredAt": "09:35:47 PM",
+          "updatedAt": "09:35:47 PM"
+        },
+        {
+          "orderId": "HE-153540",
+          "customerName": "seble",
+          "customerEmail": "mamushseble5@gmail.com",
+          "customerPhone": "0963488480",
+          "totalBirr": 959,
+          "bankName": "Lion International Bank",
+          "status": "Delivered",
+          "acceptedAt": "09:35:40 PM",
+          "deliveredAt": "09:35:41 PM",
+          "updatedAt": "09:35:41 PM"
+        },
+        {
+          "orderId": "HE-475562",
+          "customerName": "seble",
+          "customerEmail": "mamushseble5@gmail.com",
+          "customerPhone": "0963488480",
+          "totalBirr": 990,
+          "bankName": "Lion International Bank",
+          "status": "Delivered",
+          "acceptedAt": "09:35:29 PM",
+          "deliveredAt": "09:35:30 PM",
+          "updatedAt": "09:35:30 PM"
+        },
+        {
+          "orderId": "HE-669136",
+          "customerName": "seble",
+          "customerEmail": "mamushseble5@gmail.com",
+          "customerPhone": "0963488480",
+          "totalBirr": 450,
+          "bankName": "Lion International Bank",
+          "status": "Delivered",
+          "acceptedAt": "09:35:24 PM",
+          "deliveredAt": "09:35:25 PM",
+          "updatedAt": "09:35:25 PM"
+        },
+        {
+          "orderId": "HE-231540",
+          "customerName": "seble",
+          "customerEmail": "mamushseble5@gmail.com",
+          "customerPhone": "0963488480",
+          "totalBirr": 959,
+          "bankName": "Lion International Bank",
+          "status": "Delivered",
+          "acceptedAt": "08:21:29 PM",
+          "deliveredAt": "08:21:31 PM",
+          "updatedAt": "08:21:31 PM"
+        },
+        {
+          "orderId": "HE-227065",
+          "customerName": "Seble Mamush",
+          "customerEmail": "seblemamush93@gmail.com",
+          "customerPhone": "+251 911 234 567",
+          "totalBirr": 1139,
+          "bankName": "Dashen Bank (ዳሸን ባንክ)",
+          "status": "Delivered",
+          "acceptedAt": "07:13:47 PM",
+          "deliveredAt": "07:13:48 PM",
+          "updatedAt": "07:13:48 PM"
+        },
+        {
+          "orderId": "HE-349858",
+          "customerName": "seble",
+          "customerEmail": "mamushseble5@gmail.com",
+          "customerPhone": "0963488480",
+          "totalBirr": 990,
+          "bankName": "Lion International Bank",
+          "status": "Delivered",
+          "acceptedAt": "07:13:44 PM",
+          "deliveredAt": "07:13:45 PM",
+          "updatedAt": "07:13:45 PM"
+        }
+      ]
+    },
+    {
+      "managerEmail": "mamushseble5@gmail.com",
+      "managerName": "sara",
+      "branch": "Bole Main Kitchen",
+      "workDate": "2026-12-06",
+      "loginTime": "11:29:27 AM",
+      "lastActiveAt": "11:42:49 AM",
+      "acceptedOrdersCount": 2,
+      "deliveredOrdersCount": 2,
+      "totalBirrEarned": 2070,
+      "handledOrders": [
+        {
+          "orderId": "HE-570093",
+          "customerName": "seblemamush93",
+          "customerEmail": "seblemamush93@gmail.com",
+          "customerPhone": "",
+          "totalBirr": 1020,
+          "bankName": "Commercial Bank of Ethiopia (CBE)",
+          "status": "Delivered",
+          "acceptedAt": "11:29:44 AM",
+          "deliveredAt": "11:29:45 AM",
+          "updatedAt": "11:29:45 AM"
+        },
+        {
+          "orderId": "HE-490246",
+          "customerName": "Seble Mamush",
+          "customerEmail": "seblemamush93@gmail.com",
+          "customerPhone": "+251 911 234 567",
+          "totalBirr": 1050,
+          "bankName": "Dashen Bank (ዳሸን ባንክ)",
+          "status": "Delivered",
+          "acceptedAt": "11:29:42 AM",
+          "deliveredAt": "11:29:42 AM",
+          "updatedAt": "11:29:42 AM"
+        }
+      ]
+    }
+  ],
+  "contactMessages": [
+    {
+      "id": "MSG-27237",
+      "name": "seble",
+      "email": "mamushseble5@gmail.com",
+      "phone": "0963488480",
+      "type": "contact",
+      "message": "i love your foods",
+      "status": "Replied",
+      "phoneDispatched": true,
+      "phoneSent": false,
+      "phoneProvider": "dispatch-sms",
+      "emailDispatched": true,
+      "emailSent": false,
+      "replies": [
+        {
+          "id": "REP-96549",
+          "text": "ok thanks",
+          "sentBy": "sara sami",
+          "managerEmail": "mamushseble@gmail.com",
+          "sentAt": "2026-12-07T18:29:05.895Z",
+          "timeDisplay": "09:29 PM",
+          "emailSent": false,
+          "emailDispatched": true,
+          "emailProvider": "none",
+          "smsSent": false,
+          "smsDispatched": true,
+          "smsProvider": "dispatch-sms",
+          "phoneMessageBody": "KING MASS Reply (MSG-27237): ok thanks — Questions? Call/SMS +251911000999",
+          "targetEmail": "mamushseble5@gmail.com",
+          "targetPhone": "0963488480"
+        }
+      ],
+      "createdAt": "2026-12-07T18:28:01.391Z",
+      "timeDisplay": "09:28 PM"
+    },
+    {
+      "id": "MSG-72986",
+      "name": "seble",
+      "email": "mamushseble5@gmail.com",
+      "phone": "0963488480",
+      "type": "contact",
+      "message": "hello",
+      "status": "Pending Reply",
+      "phoneDispatched": true,
+      "phoneSent": false,
+      "phoneProvider": "dispatch-sms",
+      "emailDispatched": true,
+      "emailSent": false,
+      "replies": [],
+      "createdAt": "2026-12-07T18:12:08.007Z",
+      "timeDisplay": "09:12 PM"
+    },
+    {
+      "id": "MSG-50982",
+      "name": "seble",
+      "email": "mamushseble5@gmail.com",
+      "phone": "0963488480",
+      "type": "contact",
+      "message": "hello i enjoy your meal",
+      "status": "Pending Reply",
+      "phoneDispatched": true,
+      "phoneSent": false,
+      "phoneProvider": "dispatch-sms",
+      "emailDispatched": true,
+      "emailSent": false,
+      "replies": [],
+      "createdAt": "2026-12-07T18:04:39.011Z",
+      "timeDisplay": "09:04 PM"
+    },
+    {
+      "id": "MSG-84415",
+      "name": "seble",
+      "email": "mamushseble5@gmail.com",
+      "phone": "0963488480",
+      "type": "contact",
+      "message": "hello i enjoy your meal",
+      "status": "Replied",
+      "phoneDispatched": true,
+      "phoneSent": false,
+      "phoneProvider": "dispatch-sms",
+      "emailDispatched": true,
+      "emailSent": false,
+      "replies": [
+        {
+          "id": "REP-12620",
+          "text": "good",
+          "sentBy": "sara sami",
+          "managerEmail": "mamushseble@gmail.com",
+          "sentAt": "2026-12-07T18:35:14.489Z",
+          "timeDisplay": "09:35 PM",
+          "emailSent": false,
+          "emailDispatched": true,
+          "emailProvider": "none",
+          "smsSent": false,
+          "smsDispatched": true,
+          "smsProvider": "dispatch-sms",
+          "phoneMessageBody": "KING MASS Reply (MSG-84415): good — Questions? Call/SMS +251911000999",
+          "targetEmail": "mamushseble5@gmail.com",
+          "targetPhone": "0963488480"
+        }
+      ],
+      "createdAt": "2026-12-07T17:56:59.447Z",
+      "timeDisplay": "08:56 PM"
+    },
+    {
+      "id": "MSG-60496",
+      "name": "seble",
+      "email": "mamushseble5@gmail.com",
+      "phone": "0963488480",
+      "type": "contact",
+      "message": "seble",
+      "status": "Pending Reply",
+      "phoneDispatched": true,
+      "phoneSent": false,
+      "phoneProvider": "dispatch-sms",
+      "emailDispatched": true,
+      "emailSent": false,
+      "replies": [],
+      "createdAt": "2026-12-07T17:37:21.856Z",
+      "timeDisplay": "08:37 PM"
+    },
+    {
+      "id": "MSG-40414",
+      "name": "seble",
+      "email": "mamushseble5@gmail.com",
+      "phone": "0963488480",
+      "type": "contact",
+      "message": "seblenegn i love your meal",
+      "status": "Replied",
+      "phoneDispatched": true,
+      "phoneSent": false,
+      "phoneProvider": "dispatch-sms",
+      "emailDispatched": true,
+      "emailSent": false,
+      "replies": [
+        {
+          "id": "REP-16038",
+          "text": "thanks too",
+          "sentBy": "sara sami",
+          "managerEmail": "mamushseble@gmail.com",
+          "sentAt": "2026-12-07T18:20:09.215Z",
+          "timeDisplay": "09:20 PM",
+          "emailSent": false,
+          "emailDispatched": true,
+          "emailProvider": "none",
+          "smsSent": false,
+          "smsDispatched": true,
+          "smsProvider": "dispatch-sms",
+          "phoneMessageBody": "KING MASS Reply (MSG-40414): thanks too — Questions? Call/SMS +251911000999",
+          "targetEmail": "mamushseble5@gmail.com",
+          "targetPhone": "0963488480"
+        }
+      ],
+      "createdAt": "2026-12-07T16:06:08.667Z",
+      "timeDisplay": "07:06 PM"
+    }
+  ]
+}

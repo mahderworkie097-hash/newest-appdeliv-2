@@ -1,0 +1,8 @@
+{
+  "name": "new appdeliv",
+  "description": "A high-fidelity implementation of the Jeter Delivery mobile authentication and onboarding experience, featuring smooth custom screen transitions, field validations, password reset workflows, and modern visual design inspired by food delivery flows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

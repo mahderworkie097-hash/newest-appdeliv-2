@@ -1,0 +1,82 @@
+{
+  "entities": {
+    "users": {
+      "title": "Users",
+      "description": "User profiles and account settings",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "displayName": { "type": "string" },
+        "address": { "type": "string" },
+        "phone": { "type": "string" },
+        "balance": { "type": "number" },
+        "photoUrl": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email"]
+    },
+    "orders": {
+      "title": "Orders",
+      "description": "Customer food orders",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "email": { "type": "string" },
+        "items": { "type": "array" },
+        "totalUSD": { "type": "number" },
+        "totalBirr": { "type": "number" },
+        "paymentMethod": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "email", "items", "totalUSD", "status"]
+    },
+    "paymentMethods": {
+      "title": "Payment Methods",
+      "description": "Stored payment accounts or cards",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "email": { "type": "string" },
+        "type": { "type": "string" },
+        "balance": { "type": "number" },
+        "isDefault": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "email", "type"]
+    },
+    "chatMessages": {
+      "title": "Chat Messages",
+      "description": "Driver and user delivery chat messages",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "orderId": { "type": "string" },
+        "email": { "type": "string" },
+        "sender": { "type": "string" },
+        "text": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "sender", "text"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/users" },
+      "description": "User profiles indexed by userId"
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/orders" },
+      "description": "Orders indexed by orderId"
+    },
+    "/paymentMethods/{methodId}": {
+      "schema": { "$ref": "#/entities/paymentMethods" },
+      "description": "Payment methods for users"
+    },
+    "/chatMessages/{messageId}": {
+      "schema": { "$ref": "#/entities/chatMessages" },
+      "description": "Chat log between user and delivery driver"
+    }
+  }
+}
